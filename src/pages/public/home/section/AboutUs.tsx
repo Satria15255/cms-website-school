@@ -6,7 +6,7 @@ import { useNavigate } from "react-router-dom";
 const AboutUs = () => {
 	const navigate = useNavigate();
 	return (
-		<main className="grid grid-cols-1 lg:grid-cols-2 h-auto  md:py-12 lg:py-2 lg:h-screen place-items-center">
+		<main className="grid grid-cols-1 lg:grid-cols-2 h-auto  md:py-12 lg:py-2 lg:h-auto place-items-center">
 			<div className="p-5 w-full">
 				<img
 					src="/aboutUsImage.png"

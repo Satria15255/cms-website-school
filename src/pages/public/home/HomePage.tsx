@@ -12,7 +12,6 @@ const HomePage = () => {
 		<div className="flex justify-center">
 			<div className="w-full ">
 				<HeroSection />
-				<Summary />
 				<AboutUs />
 				<Affirmation />
 				<Teacher />
