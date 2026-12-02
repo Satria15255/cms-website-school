@@ -1,7 +1,15 @@
 import { MdOutlineLocationOn, MdOutlineLocalPhone } from "react-icons/md";
 import { LuClock, LuMail } from "react-icons/lu";
 import { PiListBold } from "react-icons/pi";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, NavLink } from "react-router-dom";
+
+const navLinks = [
+	{ to: "/", label: "Home" },
+	{ to: "/about-us", label: "About Us" },
+	{ to: "/class-list", label: "Classes" },
+	{ to: "/news", label: "News" },
+	{ to: "/contact", label: "Contact" },
+];
 
 const Navbar = () => {
 	const navigate = useNavigate();
@@ -46,38 +54,27 @@ const Navbar = () => {
 						SMPN 2 Tambakrejo
 					</h1>
 				</div>
-				<div className="hidden md:flex text-sm  xl:text-lg 2xl:text-xl space-x-4">
-					<ul
-						className="hover:text-[#F4BF46] transition duration-200 cursor-pointer"
-						onClick={() => navigate("/")}
-					>
-						Home
+				<nav className="hidden md:block">
+					<ul className="flex text-sm xl:text-lg 2xl:text-xl space-x-6">
+						{navLinks.map((link) => (
+							<li key={link.to}>
+								<NavLink
+									to={link.to}
+									end={link.to === "/"}
+									className={({ isActive }) =>
+										`pb-1 border-b-2 transition duration-200 ${
+											isActive
+												? "border-[#F4BF46] text-[#021B3E] font-semibold"
+												: "border-transparent hover:text-[#F4BF46]"
+										}`
+									}
+								>
+									{link.label}
+								</NavLink>
+							</li>
+						))}
 					</ul>
-					<ul
-						className="hover:text-[#F4BF46] transition duration-200 cursor-pointer"
-						onClick={() => navigate("/about-us")}
-					>
-						About Us
-					</ul>
-					<ul
-						className="hover:text-[#F4BF46] transition duration-200 cursor-pointer"
-						onClick={() => navigate("/class-list")}
-					>
-						Classes
-					</ul>
-					<ul
-						className="hover:text-[#F4BF46] transition duration-200 cursor-pointer"
-						onClick={() => navigate("/news")}
-					>
-						News
-					</ul>
-					<ul
-						className="hover:text-[#F4BF46] transition duration-200 cursor-pointer"
-						onClick={() => navigate("/contact")}
-					>
-						Contact
-					</ul>
-				</div>
+				</nav>
 				<div className="hidden md:block">
 					<button className="px-5 py-3 bg-[#F4BF46] text-sm xl:text-lg 2xl:text-xl rounded-lg text-black">
 						Hubungi Sekolah
