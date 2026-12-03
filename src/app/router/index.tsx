@@ -62,31 +62,17 @@ const AppRoutes = () => (
 						path="news/:id/edit"
 						element={<ComingSoonPage title="Edit berita" />}
 					/>
-					<Route
-						path="classes"
-						element={<ClassesPage title="Kelas" />}
-					/>
+					<Route path="classes" element={<ClassesPage />} />
 
-					<Route
-						path="teachers-staff"
-						element={<TeachersPage title="Guru" />}
-					/>
+					<Route path="teachers-staff" element={<TeachersPage />} />
 
 					<Route
 						path="profil-sekolah"
-						element={<SchoolProfilePage title="Profil Sekolah" />}
+						element={<SchoolProfilePage />}
 					/>
-					<Route
-						path="settings"
-						element={
-							<ContactSettingsPage title="Pengaturan sekolah" />
-						}
-					/>
+					<Route path="settings" element={<ContactSettingsPage />} />
 					<Route path="organization" element={<OrganizationPage />} />
-					<Route
-						path="logs"
-						element={<AuditLogPage title="Log aktivitas" />}
-					/>
+					<Route path="logs" element={<AuditLogPage />} />
 				</Route>
 			</Route>
 

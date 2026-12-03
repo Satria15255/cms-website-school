@@ -1,13 +1,10 @@
-import { useState } from "react";
+import { Suspense, useState } from "react";
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import {
 	LuLayoutDashboard,
 	LuNewspaper,
 	LuSchool,
 	LuUsers,
-	LuBriefcase,
-	LuMessageSquare,
-	LuSettings,
 	LuMenu,
 	LuLogOut,
 	LuX,
@@ -16,6 +13,7 @@ import { PiTreeStructure, PiIdentificationCardBold } from "react-icons/pi";
 import { RiDoorOpenLine } from "react-icons/ri";
 import { RxCountdownTimer } from "react-icons/rx";
 import { logout } from "@/features/auth/auth";
+import { AdminPageFallback } from "@/components/skeletons/AdminSkeletons";
 import { PATHS } from "@/app/router/paths";
 
 const NAV = [
@@ -120,7 +118,9 @@ const AdminLayout = () => {
 					</button>
 				</header>
 				<main className="flex-1 p-4 lg:p-8">
-					<Outlet />
+					<Suspense fallback={<AdminPageFallback />}>
+						<Outlet />
+					</Suspense>
 				</main>
 			</div>
 		</div>

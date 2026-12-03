@@ -1,6 +1,7 @@
 import { ClassDetails } from "@/mocks/ClassList";
 import { Teacher } from "@/mocks/TenagaPendidik";
 import { MAX_CAPACITY, clean } from "../rombelUtils";
+import type { ClassItem } from "../types";
 import type {
 	LevelMeta,
 	Rombel,
@@ -34,6 +35,11 @@ export const classService = {
 	async getAll(): Promise<Rombel[]> {
 		await wait();
 		return [...db];
+	},
+	// Data jenjang + rombel untuk halaman publik.
+	async getPublicLevels(): Promise<ClassItem[]> {
+		await wait();
+		return ClassDetails;
 	},
 	async getLevels(): Promise<LevelMeta[]> {
 		return ClassDetails.map((c) => ({

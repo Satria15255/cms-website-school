@@ -4,6 +4,7 @@ import { TenagaKependidikan } from "@/mocks/TenagaKependidikan";
 import { cleanName, initialsOf } from "@/features/organization/orgUtils";
 import { nameKey } from "@/features/classes/rombelUtils";
 import type { DirectoryInput, DirectoryPerson } from "../directory.types";
+import type { TenagaPendidikItem, tenagaKependidikanItem } from "../types";
 
 // Data in-memory dari mock Tenaga Pendidik + Tenaga Kependidikan.
 // Ganti isi fungsi dengan Axios saat backend siap.
@@ -49,6 +50,15 @@ const renumber = (list: DirectoryPerson[]) =>
 	list.map((p, i) => ({ ...p, order: i + 1 }));
 
 export const directoryService = {
+	// Direktori untuk halaman publik (beranda & tentang kami).
+	async getPublicTeachers(): Promise<TenagaPendidikItem[]> {
+		await wait();
+		return Teacher;
+	},
+	async getPublicStaff(): Promise<tenagaKependidikanItem[]> {
+		await wait();
+		return TenagaKependidikan;
+	},
 	async getAll(): Promise<DirectoryPerson[]> {
 		await wait();
 		return sorted(db);

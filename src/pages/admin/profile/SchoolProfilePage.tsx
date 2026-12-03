@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { ProfilePageSkeleton } from "@/components/skeletons/AdminSkeletons";
 import ProfileHeader from "@/features/school-profile/components/ProfileHeader";
 import ProfileStats from "@/features/school-profile/components/ProfileStats";
 import ProfileTabs from "@/features/school-profile/components/ProfileTabs";
@@ -65,7 +66,7 @@ const SchoolProfilePage = () => {
 			</p>
 		);
 	if (!saved || !draft || !stats)
-		return <p className="text-sm text-gray-500">Memuat profil sekolah…</p>;
+		return <ProfilePageSkeleton />;
 
 	const change = <K extends keyof SchoolProfile>(
 		key: K,

@@ -1,9 +1,16 @@
-import { schoolValue } from "@/mocks/SchoolValue";
+import { profileService } from "@/features/school-profile/services/profile.service";
+import { useAsync } from "@/hooks/useAsync";
+import { SummarySkeleton } from "@/components/skeletons/PublicSkeletons";
 const Summary = () => {
+	const { data: values, loading } = useAsync(profileService.getValues);
 	return (
 		<main>
-			<div className="grid grid-cols-2 bg-white md:grid-cols-4 gap-3 p-3 lg:space-x-4 h-auto lg:px-12 shadow-2xl rounded-2xl">
-				{schoolValue.map((s) => (
+			<div
+				aria-busy={loading}
+				className="grid grid-cols-2 bg-white md:grid-cols-4 gap-3 p-3 lg:space-x-4 h-auto lg:px-12 shadow-2xl rounded-2xl"
+			>
+				{loading && <SummarySkeleton />}
+				{values?.map((s) => (
 					<div
 						key={s.id}
 						className=" flex flex-col space-y-1 lg:space-y-6 p-5 rounded-lg h-auto"

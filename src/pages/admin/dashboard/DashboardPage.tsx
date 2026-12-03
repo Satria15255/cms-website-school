@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { DashboardSkeleton } from "@/components/skeletons/AdminSkeletons";
 import MainInfo from "@/features/dashboard/components/MainInfo";
 import Pintasan from "@/features/dashboard/components/Pintasan";
 import LatestNews from "@/features/dashboard/components/LatestNews";
@@ -35,8 +36,7 @@ const DashboardPage = () => {
 	}, []);
 
 	if (error) return <p className="text-sm text-red-600">{error}</p>;
-	if (!summary)
-		return <p className="text-sm text-gray-500">Memuat dashboard…</p>;
+	if (!summary) return <DashboardSkeleton />;
 
 	return (
 		<div className="flex flex-col gap-8">

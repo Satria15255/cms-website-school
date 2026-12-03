@@ -1,3 +1,4 @@
+import { motion } from "motion/react";
 import { MdOutlineLocationOn, MdOutlineLocalPhone } from "react-icons/md";
 import { LuClock, LuMail } from "react-icons/lu";
 import { PiListBold } from "react-icons/pi";
@@ -14,7 +15,12 @@ const navLinks = [
 const Navbar = () => {
 	const navigate = useNavigate();
 	return (
-		<main className="z-100 fixed top-0 w-full border-b border-gray-200">
+		<motion.main
+			className="z-100 fixed top-0 w-full border-b border-gray-200"
+			initial={{ y: "-100%", opacity: 0 }}
+			animate={{ y: 0, opacity: 1 }}
+			transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+		>
 			<div className="bg-[#021B3E] hidden md:flex justify-between text-xs lg:text-sm items-center px-6 text-white py-1 ">
 				<div className="flex gap-4">
 					<p className="flex gap-1 items-center">
@@ -86,7 +92,7 @@ const Navbar = () => {
 					</button>
 				</div>
 			</div>
-		</main>
+		</motion.main>
 	);
 };
 

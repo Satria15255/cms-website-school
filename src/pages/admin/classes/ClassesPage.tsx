@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { RombelLoadingSkeleton } from "@/components/skeletons/AdminSkeletons";
 import RombelHeader from "@/features/classes/components/admin/RombelHeader";
 import RombelStats from "@/features/classes/components/admin/RombelStats";
 import RombelForm from "@/features/classes/components/admin/RombelForm";
@@ -141,7 +142,7 @@ const ClassesPage = () => {
 			)}
 
 			{loading ? (
-				<p className="text-sm text-gray-500">Memuat data rombel…</p>
+				<RombelLoadingSkeleton />
 			) : (
 				<>
 					<RombelStats stats={stats} />

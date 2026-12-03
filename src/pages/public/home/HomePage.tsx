@@ -1,5 +1,5 @@
+import { FadeIn, SlideUp } from "@/components/motion/Reveal";
 import HeroSection from "@/pages/public/home/section/HeroSection";
-import Summary from "@/pages/public/home/section/Summary";
 import AboutUs from "@/pages/public/home/section/AboutUs";
 import Affirmation from "@/pages/public/home/section/Affirmation";
 import Teacher from "@/pages/public/home/section/Teacher";
@@ -11,13 +11,27 @@ const HomePage = () => {
 	return (
 		<div className="flex justify-center">
 			<div className="w-full ">
-				<HeroSection />
-				<AboutUs />
-				<Affirmation />
-				<Teacher />
-				<ClassList />
-				<NewsSection />
-				<ContactSection />
+				<FadeIn>
+					<HeroSection />
+				</FadeIn>
+				<SlideUp>
+					<AboutUs />
+				</SlideUp>
+				<SlideUp>
+					<Affirmation />
+				</SlideUp>
+				<SlideUp>
+					<Teacher />
+				</SlideUp>
+				<SlideUp>
+					<ClassList />
+				</SlideUp>
+				<SlideUp>
+					<NewsSection />
+				</SlideUp>
+				<SlideUp>
+					<ContactSection />
+				</SlideUp>
 			</div>
 		</div>
 	);

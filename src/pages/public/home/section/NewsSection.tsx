@@ -1,10 +1,14 @@
-import { NewsList } from "@/mocks/NewsList";
+import { newsService } from "@/features/news/services/news.service";
+import { useAsync } from "@/hooks/useAsync";
+import { NewsGridSkeleton } from "@/components/skeletons/PublicSkeletons";
+import LoadError from "@/components/common/LoadError";
 import { HiOutlineArrowSmallRight } from "react-icons/hi2";
 import NewsCard from "@/features/news/components/NewsCard";
 import { useNavigate } from "react-router-dom";
 
 const NewsSection = () => {
 	const navigate = useNavigate();
+	const { data: news, loading, error } = useAsync(newsService.getAll);
 
 	return (
 		<main className="h-auto   flex p-5 flex-col justify-center items-center space-y-8 w-full bg-white">
@@ -28,11 +32,17 @@ const NewsSection = () => {
 					</button>
 				</div>
 			</header>
-			<section className="grid grid-cols-1 md:grid-cols-3 gap-5 w-full place-items-center ">
-				{NewsList.slice(0, 3).map((n) => (
-					<NewsCard data={n} />
-				))}
-			</section>
+			{loading ? (
+				<NewsGridSkeleton />
+			) : error || !news ? (
+				<LoadError message="Berita gagal dimuat." />
+			) : (
+				<section className="grid grid-cols-1 md:grid-cols-3 gap-5 w-full place-items-center ">
+					{news.slice(0, 3).map((n) => (
+						<NewsCard key={n.id} data={n} />
+					))}
+				</section>
+			)}
 			<button
 				onClick={() => navigate("/news")}
 				className="text-sm lg:text-lg md:hidden text-[#021B3E] flex items-center gap-1 font-semibold"

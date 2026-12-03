@@ -1,10 +1,18 @@
-import { ClassDetails } from "@/mocks/ClassList";
+import { classService } from "@/features/classes/services/class.service";
+import { useAsync } from "@/hooks/useAsync";
+import { ClassLevelsSkeleton } from "@/components/skeletons/PublicSkeletons";
+import LoadError from "@/components/common/LoadError";
 import { HiOutlineUser } from "react-icons/hi";
 import { HiOutlineArrowSmallRight } from "react-icons/hi2";
 import { useNavigate } from "react-router-dom";
 
 const ClassList = () => {
 	const navigate = useNavigate();
+	const {
+		data: levels,
+		loading,
+		error,
+	} = useAsync(classService.getPublicLevels);
 
 	return (
 		<main className="h-auto   p-5 flex flex-col justify-center lg:items-center space-y-8 w-full bg-[#EBF1FF]">
@@ -21,38 +29,46 @@ const ClassList = () => {
 					optimal.
 				</p>
 			</header>
-			<section className="grid grid-cols-1 lg:grid-cols-3 gap-5 w-full place-items-center lg:px-12">
-				{ClassDetails.map((c) => (
-					<div className="w-full h-60 lg:h-90 bg-white rounded-xl p-3 lg:p-6 flex flex-col justify-between">
-						<div className="flex justify-between">
-							<p className="font-semibold text-sm text-[#B8890B]">
-								TINGKAT {c.tingkat}
-							</p>
-						</div>
-						<div className="flex flex-col space-y-2">
-							<p className="text-[#021B3E] text-2xl font-serif">
-								Tingkat Kelas {c.symbol}
-							</p>
-							<p className="text-sm lg:text-lg text-gray-500 max-w-md">
-								{c.description}
-							</p>
-						</div>
-						<div className="flex items-center gap-2 bg-[#EBF1FF] p-2 rounded-xl">
-							<span className="text-[#B8890B] text-lg p-3">
-								<HiOutlineUser />
-							</span>
-							<div>
-								<p className="text-sm text-gray-500">
-									Koordinator Wali Kelas
-								</p>
-								<p className="text-sm text-[#021B3E] font-semibold">
-									{c.koord}
+			{loading ? (
+				<ClassLevelsSkeleton />
+			) : error || !levels ? (
+				<LoadError message="Daftar kelas gagal dimuat." />
+			) : (
+				<section className="grid grid-cols-1 lg:grid-cols-3 gap-5 w-full place-items-center lg:px-12">
+					{levels.map((c) => (
+						<div
+							key={c.id}
+							className="w-full h-60 lg:h-90 bg-white rounded-xl p-3 lg:p-6 flex flex-col justify-between">
+							<div className="flex justify-between">
+								<p className="font-semibold text-sm text-[#B8890B]">
+									TINGKAT {c.tingkat}
 								</p>
 							</div>
+							<div className="flex flex-col space-y-2">
+								<p className="text-[#021B3E] text-2xl font-serif">
+									Tingkat Kelas {c.symbol}
+								</p>
+								<p className="text-sm lg:text-lg text-gray-500 max-w-md">
+									{c.description}
+								</p>
+							</div>
+							<div className="flex items-center gap-2 bg-[#EBF1FF] p-2 rounded-xl">
+								<span className="text-[#B8890B] text-lg p-3">
+									<HiOutlineUser />
+								</span>
+								<div>
+									<p className="text-sm text-gray-500">
+										Koordinator Wali Kelas
+									</p>
+									<p className="text-sm text-[#021B3E] font-semibold">
+										{c.koord}
+									</p>
+								</div>
+							</div>
 						</div>
-					</div>
-				))}
-			</section>
+					))}
+				</section>
+			)}
 			<div className="flex gap-4 w-full justify-center">
 				<button
 					onClick={() => navigate("/class-list")}

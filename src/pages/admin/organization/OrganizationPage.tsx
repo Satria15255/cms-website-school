@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { OrgLoadingSkeleton } from "@/components/skeletons/AdminSkeletons";
 import OrgHeader from "@/features/organization/components/OrgHeader";
 import OrgStats from "@/features/organization/components/OrgStats";
 import OrgForm from "@/features/organization/components/OrgForm";
@@ -107,9 +108,7 @@ const OrganizationPage = () => {
 			)}
 
 			{loading ? (
-				<p className="text-sm text-gray-500">
-					Memuat struktur organisasi…
-				</p>
+				<OrgLoadingSkeleton />
 			) : (
 				<>
 					<OrgStats stats={stats} />

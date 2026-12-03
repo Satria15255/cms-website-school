@@ -1,5 +1,6 @@
 import { NewsList } from "@/mocks/NewsList";
 import { newsAdminFallback, newsAdminMeta } from "@/mocks/NewsAdminMeta";
+import { createSlug } from "@/utils/createSlug";
 import type { NewsItem } from "../types";
 import type { AdminNewsItem, NewsStatus } from "../admin.types";
 
@@ -25,6 +26,11 @@ export const newsService = {
 	async getAll(): Promise<NewsItem[]> {
 		await wait();
 		return [...db];
+	},
+	// Dipakai halaman detail publik: cari berita dari slug judulnya.
+	async getBySlug(slug: string): Promise<NewsItem | null> {
+		await wait();
+		return db.find((n) => createSlug(n.title) === slug) ?? null;
 	},
 	async getAdminList(): Promise<AdminNewsItem[]> {
 		await wait();

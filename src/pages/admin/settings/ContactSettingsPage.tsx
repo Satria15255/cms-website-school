@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { ContactSettingsPageSkeleton } from "@/components/skeletons/AdminSkeletons";
 import ContactSettingsHeader from "@/features/contact/components/admin/ContactSettingsHeader";
 import ContactSettingsStats from "@/features/contact/components/admin/ContactSettingsStats";
 import AddressCard from "@/features/contact/components/admin/AddressCard";
@@ -60,9 +61,7 @@ const ContactSettingsPage = () => {
 			</p>
 		);
 	if (!saved || !draft || !savedStats)
-		return (
-			<p className="text-sm text-gray-500">Memuat pengaturan kontak…</p>
-		);
+		return <ContactSettingsPageSkeleton />;
 
 	const change = <K extends keyof ContactSettings>(
 		key: K,

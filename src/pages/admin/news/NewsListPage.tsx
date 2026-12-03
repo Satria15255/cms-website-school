@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { NewsLoadingSkeleton } from "@/components/skeletons/AdminSkeletons";
 import NewsHeader from "@/features/news/components/admin/NewsHeader";
 import NewsStats from "@/features/news/components/admin/NewsStats";
 import NewsTable from "@/features/news/components/admin/NewsTable";
@@ -42,7 +43,7 @@ const NewsListPage = () => {
 			<NewsHeader />
 			{error && <p className="text-sm text-red-600">{error}</p>}
 			{loading ? (
-				<p className="text-sm text-gray-500">Memuat berita…</p>
+				<NewsLoadingSkeleton />
 			) : (
 				<>
 					<NewsStats stats={stats} />

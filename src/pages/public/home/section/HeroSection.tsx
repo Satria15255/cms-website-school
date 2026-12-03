@@ -1,7 +1,6 @@
 import { TfiLayoutLineSolid } from "react-icons/tfi";
 import { HiOutlineArrowSmallRight } from "react-icons/hi2";
 import { MdOutlineMessage } from "react-icons/md";
-import { PiBookOpenUserBold } from "react-icons/pi";
 import { useNavigate } from "react-router-dom";
 import Summary from "./Summary";
 

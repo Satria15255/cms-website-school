@@ -1,16 +1,27 @@
-import { NewsList } from "@/mocks/NewsList";
+import { newsService } from "@/features/news/services/news.service";
+import { useAsync } from "@/hooks/useAsync";
 import LatestNewsCard from "@/features/news/components/LatestNewsCard";
 import NewsCard from "@/features/news/components/NewsCard";
+import {
+	LatestNewsSkeleton,
+	NewsGridSkeleton,
+} from "@/components/skeletons/PublicSkeletons";
+import LoadError from "@/components/common/LoadError";
 
 const NewsSection = () => {
-	const latestNews = NewsList[0];
-	const otherNews = NewsList.slice(1);
+	const { data: news, loading, error } = useAsync(newsService.getAll);
+	const latestNews = news?.[0];
+	const otherNews = news?.slice(1) ?? [];
 
 	return (
 		<main className="min-h-screen px">
 			{/*Latest News Posted*/}
 			<section className="h-auto p-5 py-14 flex justify-center items-center bg-[#EBF1FF]">
-				<LatestNewsCard news={latestNews} />
+				{loading ? (
+					<LatestNewsSkeleton />
+				) : latestNews ? (
+					<LatestNewsCard news={latestNews} />
+				) : null}
 			</section>
 
 			{/*News List*/}
@@ -25,11 +36,20 @@ const NewsSection = () => {
 						dan berintegritas
 					</p>
 				</div>
-				<div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-					{otherNews.map((news) => (
-						<NewsCard key={news.id} data={news} />
-					))}
-				</div>
+				{loading ? (
+					<NewsGridSkeleton
+						count={6}
+						className="grid grid-cols-1 md:grid-cols-3 gap-8"
+					/>
+				) : error ? (
+					<LoadError message="Berita gagal dimuat. Muat ulang halaman." />
+				) : (
+					<div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+						{otherNews.map((item) => (
+							<NewsCard key={item.id} data={item} />
+						))}
+					</div>
+				)}
 			</section>
 		</main>
 	);

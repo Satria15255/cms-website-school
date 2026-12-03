@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { DirectoryLoadingSkeleton } from "@/components/skeletons/AdminSkeletons";
 import DirectoryHeader from "@/features/teachers/components/DirectoryHeader";
 import DirectoryStats from "@/features/teachers/components/DirectoryStats";
 import DirectoryForm from "@/features/teachers/components/DirectoryForm";
@@ -151,7 +152,7 @@ const TeachersPage = () => {
 			)}
 
 			{loading ? (
-				<p className="text-sm text-gray-500">Memuat direktori…</p>
+				<DirectoryLoadingSkeleton />
 			) : (
 				<>
 					<DirectoryStats stats={stats} />
