@@ -3,6 +3,8 @@ import { MdOutlineLocationOn, MdOutlineLocalPhone } from "react-icons/md";
 import { LuClock, LuMail } from "react-icons/lu";
 import { PiListBold } from "react-icons/pi";
 import { useNavigate, NavLink } from "react-router-dom";
+import { useState } from "react";
+import SidebarNav from "./SidebarNav";
 
 const navLinks = [
 	{ to: "/", label: "Home" },
@@ -13,6 +15,7 @@ const navLinks = [
 ];
 
 const Navbar = () => {
+	const [isOpen, setIsOpen] = useState(false);
 	const navigate = useNavigate();
 	return (
 		<motion.main
@@ -87,11 +90,12 @@ const Navbar = () => {
 					</button>
 				</div>
 				<div className="md:hidden">
-					<button>
+					<button onClick={() => setIsOpen(true)}>
 						<PiListBold />
 					</button>
 				</div>
 			</div>
+			{isOpen && <SidebarNav onClose={() => setIsOpen(false)} />}
 		</motion.main>
 	);
 };
