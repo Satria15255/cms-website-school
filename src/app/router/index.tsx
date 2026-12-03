@@ -30,7 +30,7 @@ const TeachersPage = lazy(() => import("@/pages/admin/teachers/TeachersPage"));
 const ContactSettingsPage = lazy(
 	() => import("@/pages/admin/settings/ContactSettingsPage"),
 );
-const AuditLogPage = lazy(() => import("@/pages/admin/logs/AuditLogPage"));
+const AuditLogPage = lazy(() => import("@/pages/admin/audit/AuditLogPage"));
 const ComingSoonPage = lazy(() => import("@/pages/admin/ComingSoonPage"));
 
 const AppRoutes = () => (
