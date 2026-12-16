@@ -20,7 +20,7 @@ const Header = () => {
 					<span className="text-xl text-[#B8890B]">
 						<PiHouseDuotone />
 					</span>
-					<p className="text-gray-500 text-sm lg:text-lg">
+					<p className="text-gray-500 text-sm xl:text-lg">
 						Beranda{" "}
 						<span className="text-[#021B3E] font-bold">
 							/ Kabar & Warta Sekolah
@@ -30,7 +30,7 @@ const Header = () => {
 				<div className="hidden md:flex items-center gap-2">
 					<span className="w-2 h-2 bg-[#F4BF46] flex items-center justify-center rounded-full"></span>
 
-					<p className="text-lg">
+					<p className="text-sm xl:text-lg">
 						Kanal Publikasi Resmi SMP Nusantara
 					</p>
 				</div>
