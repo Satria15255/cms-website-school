@@ -5,7 +5,7 @@ import type { NewsItem } from "@/features/news/types";
 
 const NewsCard = ({ data }: { data: NewsItem }) => {
 	return (
-		<main className="w-full h-110 md:h-80 lg:min-h-140 bg-white rounded-lg  flex flex-col  border border-gray-200 shadow-lg">
+		<main className="w-full h-110 md:h-80 lg:min-h-140 2xl:min-h-150 bg-white rounded-lg  flex flex-col  border border-gray-200 shadow-lg">
 			<div className="relative">
 				<div className="w-full  h-50  md:h-40 lg:h-70 bg-gray-200 rounded-t-xl">
 					<img
@@ -20,7 +20,7 @@ const NewsCard = ({ data }: { data: NewsItem }) => {
 					</p>
 				</div>
 			</div>
-			<div className="flex flex-col h-auto justify-around 2xl:gap-4 p-3 lg:p-6">
+			<div className="flex flex-col h-auto justify-around gap-4 2xl:gap-4 p-3 lg:p-6">
 				<div>
 					<p className="text-xs lg:text-sm text-gray-500">
 						{data.date}
