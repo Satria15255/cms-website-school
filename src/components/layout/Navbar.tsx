@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import { MdOutlineLocationOn, MdOutlineLocalPhone } from "react-icons/md";
 import { LuClock, LuMail } from "react-icons/lu";
-import { PiListBold } from "react-icons/pi";
+import { GiHamburgerMenu } from "react-icons/gi";
 import { useNavigate, NavLink } from "react-router-dom";
 import { useState } from "react";
 import SidebarNav from "./SidebarNav";
@@ -24,7 +24,7 @@ const Navbar = () => {
 			animate={{ y: 0, opacity: 1 }}
 			transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
 		>
-			<div className="bg-[#021B3E] hidden md:flex justify-between text-xs lg:text-sm items-center px-6 text-white py-1 ">
+			<div className="bg-[#021B3E] flex justify-between text-xs lg:text-sm items-center px-3 md:px-6 text-white py-1 ">
 				<div className="flex gap-4">
 					<p className="flex gap-1 items-center">
 						<span className="text-[#F4BF46]">
@@ -32,7 +32,7 @@ const Navbar = () => {
 						</span>
 						JL.Pendidikan Karakter No 12, Jakarta
 					</p>
-					<p className="flex gap-1 items-center">
+					<p className="hidden md:flex gap-1 items-center">
 						<span className="text-[#F4BF46]">
 							<MdOutlineLocalPhone />
 						</span>
@@ -40,7 +40,7 @@ const Navbar = () => {
 					</p>
 				</div>
 				<div className="flex gap-4">
-					<p className="flex gap-1 items-center">
+					<p className="hidden md:flex gap-1 items-center">
 						<span className="text-[#F4BF46]">
 							<LuMail />
 						</span>
@@ -54,7 +54,7 @@ const Navbar = () => {
 					</p>
 				</div>
 			</div>
-			<div className="flex justify-between items-center px-6 py-4 bg-white">
+			<div className="flex justify-between items-center px-6 py-3 md:py-4 bg-white">
 				<div>
 					<h1
 						onClick={() => navigate("/")}
@@ -89,9 +89,9 @@ const Navbar = () => {
 						Hubungi Sekolah
 					</button>
 				</div>
-				<div className="md:hidden">
+				<div className="md:hidden flex items-center">
 					<button onClick={() => setIsOpen(true)}>
-						<PiListBold />
+						<GiHamburgerMenu size={25} />
 					</button>
 				</div>
 			</div>
