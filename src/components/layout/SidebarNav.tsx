@@ -14,7 +14,11 @@ const navLinks = [
 	{ to: "/contact", label: "Contact", icon: <FaPhone /> },
 ];
 
-const SidebarNav = ({ onClose }: { onClose: onClose }) => {
+interface SidebarProps {
+	onClose: () => void;
+}
+
+const SidebarNav = ({ onClose }: SidebarProps) => {
 	return (
 		<main
 			onClick={onClose}

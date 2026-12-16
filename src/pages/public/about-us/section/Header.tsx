@@ -3,7 +3,7 @@ import { LuUsers } from "react-icons/lu";
 
 const Header = () => {
 	return (
-		<main className="h-auto  2xl:min-h-150 bg-[#EBF1FF] mt-16 md:pt-16 flex flex-col justify-center space-y-4 p-4 md:p-14">
+		<main className="h-auto  2xl:min-h-150 bg-[#EBF1FF]  md:pt-16 flex flex-col justify-center space-y-4 p-4 md:p-14">
 			<div className="text-xs xl:text-lg">
 				<p className="">
 					Beranda /{" "}
