@@ -10,7 +10,7 @@ const HeroSection = () => {
 		<main className=" relative pt-12 md:mt-12  pb-12  h-280 place-items-center">
 			<div className="w-full">
 				<img
-					src="/heroImage2.png"
+					src="/heroImage.webp"
 					alt=""
 					className="absolute object-cover inset-0 w-full h-200 lg:h-230 object-top"
 				/>

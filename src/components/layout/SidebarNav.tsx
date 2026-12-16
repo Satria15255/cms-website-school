@@ -2,7 +2,7 @@ import { IoHomeOutline } from "react-icons/io5";
 import { RiQuestionnaireLine } from "react-icons/ri";
 import { LuNewspaper, LuSchool } from "react-icons/lu";
 import { FaPhone } from "react-icons/fa";
-import { useNavigate, NavLink } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 
 const navLinks = [
 	{ to: "/", label: "Home", icon: <IoHomeOutline /> },
@@ -12,7 +12,7 @@ const navLinks = [
 	{ to: "/contact", label: "Contact", icon: <FaPhone /> },
 ];
 
-const SidebarNav = ({ onClose }) => {
+const SidebarNav = ({ onClose }: { onClose: onClose }) => {
 	return (
 		<main
 			onClick={onClose}
