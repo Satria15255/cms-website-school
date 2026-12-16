@@ -24,7 +24,7 @@ const Navbar = () => {
 			animate={{ y: 0, opacity: 1 }}
 			transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
 		>
-			<div className="bg-[#021B3E] flex justify-between text-xs lg:text-sm items-center px-3 md:px-6 text-white py-1 ">
+			<div className="bg-[#021B3E] hidden md:flex justify-between text-xs lg:text-sm items-center px-3 md:px-6 text-white py-1 ">
 				<div className="flex gap-4">
 					<p className="flex gap-1 items-center">
 						<span className="text-[#F4BF46]">
@@ -32,7 +32,7 @@ const Navbar = () => {
 						</span>
 						JL.Pendidikan Karakter No 12, Jakarta
 					</p>
-					<p className="hidden md:flex gap-1 items-center">
+					<p className="flex gap-1 items-center">
 						<span className="text-[#F4BF46]">
 							<MdOutlineLocalPhone />
 						</span>
@@ -40,7 +40,7 @@ const Navbar = () => {
 					</p>
 				</div>
 				<div className="flex gap-4">
-					<p className="hidden md:flex gap-1 items-center">
+					<p className="flex gap-1 items-center">
 						<span className="text-[#F4BF46]">
 							<LuMail />
 						</span>

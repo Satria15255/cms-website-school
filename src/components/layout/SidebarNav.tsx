@@ -1,6 +1,8 @@
 import { IoHomeOutline } from "react-icons/io5";
 import { RiQuestionnaireLine } from "react-icons/ri";
 import { LuNewspaper, LuSchool } from "react-icons/lu";
+import { MdOutlineLocationOn, MdOutlineLocalPhone } from "react-icons/md";
+import { LuClock, LuMail } from "react-icons/lu";
 import { FaPhone } from "react-icons/fa";
 import { NavLink } from "react-router-dom";
 
@@ -44,6 +46,33 @@ const SidebarNav = ({ onClose }: { onClose: onClose }) => {
 						))}
 					</ul>
 				</nav>
+				<div className="bg-[#021B3E] flex flex-col gap-4 text-xs lg:text-sm items-start px-3 mx-3 rounded-xl h-auto text-white py-3 ">
+					<p className="flex gap-1 items-center">
+						<span className="text-[#F4BF46]">
+							<MdOutlineLocationOn />
+						</span>
+						JL.Pendidikan Karakter No 12, Jakarta
+					</p>
+					<p className=" flex gap-1 items-center">
+						<span className="text-[#F4BF46]">
+							<MdOutlineLocalPhone />
+						</span>
+						+62 8246 0934
+					</p>
+
+					<p className=" flex gap-1 items-center">
+						<span className="text-[#F4BF46]">
+							<LuMail />
+						</span>
+						info@gmail.com
+					</p>
+					<p className="flex gap-1 items-center">
+						<span className="text-[#F4BF46]">
+							<LuClock />
+						</span>
+						Sen - Jum : 07.00 - 15.30
+					</p>
+				</div>
 			</div>
 		</main>
 	);

@@ -13,9 +13,9 @@ const Summary = () => {
 				{values?.map((s) => (
 					<div
 						key={s.id}
-						className=" flex flex-col space-y-1 lg:space-y-6 p-3 lg:p-5 rounded-lg h-auto"
+						className=" flex flex-col space-y-1 lg:space-y-6 p-3 2xl:p-5 rounded-lg h-auto"
 					>
-						<div className="flex flex-col md:flex-row items-center gap-4">
+						<div className="flex flex-col 2xl:flex-row items-center gap-4">
 							<div className="bg-[#1B3054] p-2 w-15 h-15 xl:w-20 xl:h-20 flex justify-center rounded-lg items-center">
 								<p className=" text-[#F4BF46] text-2xl lg:text-4xl">
 									{s.icon}
@@ -25,10 +25,10 @@ const Summary = () => {
 								{s.title}
 							</p>
 						</div>
-						<p className="hidden md:block text-sm md:text-xs  lg:text-lg xl:text-lg text-gray-500">
+						<p className="hidden 2xl:block text-sm md:text-xs  lg:text-lg xl:text-lg text-gray-500">
 							{s.description}
 						</p>
-						<p className="text-xs text-center lg:text-lg md:hidden text-gray-500">
+						<p className="text-xs text-center lg:text-lg 2xl:hidden text-gray-500">
 							{s.description2}
 						</p>
 					</div>
