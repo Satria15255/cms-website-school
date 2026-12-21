@@ -22,21 +22,21 @@ const Address = () => {
 					</p>
 				</div>
 
-				<div className="flex flex-col md:flex-row w-full gap-2 rounded-xl border items-start border-gray-200 p-8 shadow-lg">
+				<div className="flex flex-col md:flex-row w-full gap-3 rounded-xl border items-start border-gray-200 p-8 shadow-lg">
 					<span className="bg-blue-100 p-4 rounded-xl text-5xl">
 						<HiOutlineBuildingOffice2 />
 					</span>
 					<div className="space-y-3">
-						<h1 className="text-2xl lg:text-4xl font-serif text-[#021B3E] ">
+						<h1 className="text-2xl 2xl:text-4xl font-serif text-[#021B3E] ">
 							Gedung SMP Nusantara
 						</h1>
-						<p className="text-sm  lg:text-lg text-gray-600">
+						<p className="text-sm  2xl:text-lg text-gray-600">
 							Jl. Pendidikan Karakter No. 12, Kelurahan Cilandak,
 							Jakarta Selatan, DKI Jakarta 10110
 						</p>
 						<div className="flex items-center gap-2 bg-gray-100 rounded-xl p-4">
 							<FaTrainSubway />
-							<p className="text-sm lg:text-lg">
+							<p className="text-sm 2xl:text-lg">
 								Akses mudah via MRT Stasiun Fatmawati (10 menit)
 								dan TransJakarta Koridor 6/7.
 							</p>
@@ -47,7 +47,7 @@ const Address = () => {
 				<div className="flex flex-col w-full gap-3 rounded-xl border   border-gray-200 p-4 lg:p-8 shadow-lg">
 					<div className="flex items-center gap-4 text-4xl">
 						<LuCalendarClock />
-						<h1 className="text-2xl lg:text-4xl font-serif text-[#021B3E] ">
+						<h1 className="text-2xl 2xl:text-4xl font-serif text-[#021B3E] ">
 							Jadwal Pelayanan Administrasi & Tamu
 						</h1>
 					</div>
@@ -104,7 +104,7 @@ const Address = () => {
 				<div className="flex flex-col w-full gap-3 rounded-xl border   border-gray-200 p-4 lg:p-8 shadow-lg">
 					<div className="flex items-center gap-4 text-4xl">
 						<LuCalendarClock />
-						<h1 className="text-2xl lg:text-4xl font-serif text-[#021B3E] ">
+						<h1 className="text-2xl 2xl:text-4xl font-serif text-[#021B3E] ">
 							Unit Pelayanan Khusus
 						</h1>
 					</div>
@@ -119,7 +119,7 @@ const Address = () => {
 									Wahyuni, A.Md
 								</p>
 							</div>
-							<p className="text-lg w-1/4">Ext.101</p>
+							<p className="text-lg 2xl:w-1/4">Ext.101</p>
 						</div>
 						<div className="flex items-center justify-between gap-2 bg-gray-100 rounded-xl p-4">
 							<div className="flex flex-col gap-1">
@@ -131,7 +131,7 @@ const Address = () => {
 									Maya Indah, S.Sos
 								</p>
 							</div>
-							<p className="text-lg w-1/4">Ext.101</p>
+							<p className="text-lg 2xl:w-1/4">Ext.101</p>
 						</div>
 						<div className="flex items-center justify-between gap-2 bg-gray-100 rounded-xl p-4">
 							<div className="flex flex-col gap-1">
@@ -143,7 +143,7 @@ const Address = () => {
 									(Humas)
 								</p>
 							</div>
-							<p className="text-lg w-1/4">Ext.108</p>
+							<p className="text-lg 2xl:w-1/4">Ext.108</p>
 						</div>
 					</div>
 				</div>
@@ -167,7 +167,7 @@ const Address = () => {
   "
 						/>
 					</div>
-					<div className="flex items-center justify-between p-3 lg:p-5 text-sm lg:text-lg font-semibold rounded-b-lg shadow-xl">
+					<div className="flex items-center justify-between p-3 lg:p-5 text-sm 2xl:text-lg font-semibold rounded-b-lg shadow-xl">
 						<p className="font-semibold flex items-center gap-2">
 							<PiSealCheckBold size={30} />
 							Lingkungan Asri, Bersetifikasi Sekolah Ramah Anak

@@ -20,10 +20,10 @@ const ClassList = () => {
 				<p className="text-sm font-semibold text-[#B8890B] ">
 					JENJANG PEMBINAAN
 				</p>
-				<h1 className="text-3xl lg:text-5xl font-serif text-[#021B3E]">
+				<h1 className="text-3xl xl:text-4xl 2xl:text-5xl font-serif text-[#021B3E]">
 					Daftar Kelas & Pembinaan
 				</h1>
-				<p className="text-sm lg:text-lg max-w-lg lg:text-center text-gray-700">
+				<p className="text-sm 2xl:text-lg max-w-lg lg:text-center text-gray-700">
 					Struktur kelas jenjang VII, VIII, dan IX didampingi wali
 					kelas berdedikasi guna memastikan monitoring belajar
 					optimal.
@@ -38,7 +38,7 @@ const ClassList = () => {
 					{levels.map((c) => (
 						<div
 							key={c.id}
-							className="w-full h-60 lg:h-90 bg-white rounded-xl p-3 lg:p-6 flex flex-col justify-between"
+							className="w-full h-70 2xl:h-90 bg-white rounded-xl p-3 lg:p-6 flex flex-col justify-between"
 						>
 							<div className="flex justify-between">
 								<p className="font-semibold text-sm text-[#B8890B]">
@@ -49,7 +49,7 @@ const ClassList = () => {
 								<p className="text-[#021B3E] text-2xl font-serif">
 									Tingkat Kelas {c.symbol}
 								</p>
-								<p className="text-sm lg:text-lg text-gray-500 max-w-md">
+								<p className="text-sm xl:text-md 2xl:text-lg text-gray-500 max-w-md">
 									{c.description}
 								</p>
 							</div>
@@ -73,7 +73,7 @@ const ClassList = () => {
 			<div className="flex gap-4 w-full justify-center">
 				<button
 					onClick={() => navigate("/class-list")}
-					className="w-full lg:w-2/8 2xl:w-1/8 py-3 text-sm lg:text-lg bg-[#021B3E] text-white rounded-xl font-semibold border border-gray-200 flex gap-1 justify-center items-center"
+					className="w-full lg:w-2/8 2xl:w-1/8 py-3 text-sm 2xl:text-lg bg-[#021B3E] text-white rounded-xl font-semibold border border-gray-200 flex gap-1 justify-center items-center"
 				>
 					Lihat Semua Kelas <HiOutlineArrowSmallRight />
 				</button>

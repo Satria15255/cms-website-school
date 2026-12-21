@@ -12,12 +12,12 @@ const ContactCard = ({ data }: { data: ContactItem }) => {
 					{data.label}
 				</span>
 			</div>
-			<div>
+			<div className="space-y-2">
 				<h1 className="text-2xl 2xl:text-3xl text-[#021B3E] font-bold">
 					{" "}
 					{data.title}
 				</h1>
-				<p className="text-sm lg:text-lg text-gray-700">
+				<p className="text-sm 2xl:text-lg text-gray-700">
 					{" "}
 					{data.description}
 				</p>
@@ -29,7 +29,7 @@ const ContactCard = ({ data }: { data: ContactItem }) => {
 				<p className="text-sm text-gray-600">{data.contactDesc}</p>
 			</div>
 			<div className="w-full">
-				<button className="w-full p-3 text-lg flex gap-3 items-center justify-center bg-[#021B3E] rounded-xl text-white">
+				<button className="w-full p-3 text-sm 2xl:text-lg flex gap-3 items-center justify-center bg-[#021B3E] rounded-xl text-white">
 					{" "}
 					{data.cta.ctaIcon} {data.cta.text}
 				</button>
