@@ -15,7 +15,7 @@ const ClassList = () => {
 	} = useAsync(classService.getPublicLevels);
 
 	return (
-		<main className="h-auto   p-5 flex flex-col justify-center lg:items-center space-y-8 w-full bg-[#EBF1FF]">
+		<main className="h-auto p-5 2xl:py-12 flex flex-col justify-center lg:items-center space-y-8 w-full bg-[#EBF1FF]">
 			<header className="flex flex-col lg:items-center space-y-3">
 				<p className="text-sm font-semibold text-[#B8890B] ">
 					JENJANG PEMBINAAN
@@ -34,11 +34,12 @@ const ClassList = () => {
 			) : error || !levels ? (
 				<LoadError message="Daftar kelas gagal dimuat." />
 			) : (
-				<section className="grid grid-cols-1 lg:grid-cols-3 gap-5 w-full place-items-center lg:px-12">
+				<section className="grid grid-cols-1 lg:grid-cols-3 gap-5 w-full place-items-center lg:px-12 2xl:px-1 2xl:max-w-7/8">
 					{levels.map((c) => (
 						<div
 							key={c.id}
-							className="w-full h-60 lg:h-90 bg-white rounded-xl p-3 lg:p-6 flex flex-col justify-between">
+							className="w-full h-60 lg:h-90 bg-white rounded-xl p-3 lg:p-6 flex flex-col justify-between"
+						>
 							<div className="flex justify-between">
 								<p className="font-semibold text-sm text-[#B8890B]">
 									TINGKAT {c.tingkat}
