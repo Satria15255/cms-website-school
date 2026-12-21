@@ -16,7 +16,7 @@ const Footer = () => {
 							UNGGUL & BERKARAKTER
 						</span>
 					</h1>
-					<p className="text-sm md:text-xs xl:text-lg 2xl:lg:text-xl max-w-lg ">
+					<p className="text-sm md:text-xs xl:text-lg 2xl:text-lg max-w-lg ">
 						{" "}
 						Mendidik generasi muda berakhlak mulia, berprestasi
 						akademik tinggi, serta berwawasan global berlandaskan
