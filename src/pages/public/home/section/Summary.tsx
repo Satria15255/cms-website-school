@@ -21,11 +21,11 @@ const Summary = () => {
 									{s.icon}
 								</p>
 							</div>
-							<p className="text-sm text-center md:text-sm  h-9 xl:h-12 2xl:h-15 flex items-center lg:text-2xl font-semibold">
+							<p className="text-sm text-center 2xl:text-left md:text-sm  h-9 xl:h-12 2xl:h-15 flex items-center lg:text-2xl font-semibold">
 								{s.title}
 							</p>
 						</div>
-						<p className="hidden 2xl:block text-sm md:text-xs  lg:text-lg xl:text-lg text-gray-500">
+						<p className="hidden 2xl:block text-sm md:text-xs  lg:text-lg xl:text-lg 2xl:text-sm text-gray-500">
 							{s.description}
 						</p>
 						<p className="text-xs text-center lg:text-lg 2xl:hidden text-gray-500">
