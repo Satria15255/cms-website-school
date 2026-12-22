@@ -10,9 +10,9 @@ const HeroSection = () => {
 		<main className=" relative pt-12 md:mt-12  pb-12 h-250 md:h-180 lg:h-230 2xl:h-270 ">
 			<div className="w-full flex justify-center">
 				<img
-					src="/heroImage.webp"
+					src="/heroSection.png"
 					alt=""
-					className="absolute object-cover inset-0 w-full h-180 md:h-140 lg:h-180 2xl:h-230 object-top"
+					className="absolute object-cover inset-0 w-full h-180 md:h-140 lg:h-180 2xl:h-230 "
 				/>
 				<div className="absolute w-full h-170 md:h-130 lg:h-170 2xl:h-220 bg-gradient-to-r from-black/90 via-black/50 via-45% to-transparent" />
 				<div className="relative z-10 text-white xl:max-w-7/8 w-full p-8 xl:p-0 h-130 md:h-100 lg:h-150 2xl:h-200 space-y-2 xl:space-y-5 flex flex-col justify-center">
@@ -23,29 +23,27 @@ const HeroSection = () => {
 						</span>
 						PENDIDIKAN BERKARAKTER & BERPRESTASI
 					</p>
-					<h1 className="text-3xl xl:text-5xl 2xl:text-6xl lg:flex flex-col gap-2 md:max-w-3/4 2xl:max-w-4/5 w-full font-serif">
+					<h1 className="text-3xl xl:text-5xl 2xl:text-7xl  gap-2 md:max-w-3/4 2xl:max-w-2/4 w-full font-serif">
 						<span className="">Membimbing Generasi Muda,</span>
-						<span className="text-[#F4BF46] lg:text-[#B8890B]">
-							Membentuk Masa Depan Mulia
-						</span>
+						<span className=" ">Membentuk Masa Depan Mulia</span>
 					</h1>
-					<p className="text-sm 2xl:text-lg max-w-2xl md:max-w-2/3   w-full">
+					<p className="text-sm 2xl:text-lg max-w-2xl md:max-w-2/3 2xl:max-w-1/2 font-light w-full">
 						Lingkungan belajar yang hangat, suportif, dan adaptif
 						untuk menggali potensi setiap siswa jenjang SMP menuju
 						karakter unggul dan berdaya saing.
 					</p>
 					<div className="flex  text-sm md:text-xs lg:text-lg   gap-3 w-full md:w-3/5 xl:w-1/3">
 						<button
-							onClick={() => navigate("/about-us")}
-							className="flex gap-2 justify-center items-center w-1/2 py-3 bg-transparent border border-white  text-white rounded-lg font-semibold"
-						>
-							Kenali Sekolah <HiOutlineArrowSmallRight />
-						</button>
-						<button
 							onClick={() => navigate("/contact")}
 							className="flex gap-2 justify-center items-center w-1/2 py-3 bg-[#F4BF46]  text-black rounded-lg font-semibold"
 						>
 							Hubungi Sekolah <MdOutlineMessage />
+						</button>
+						<button
+							onClick={() => navigate("/about-us")}
+							className="flex gap-2 justify-center items-center w-1/2 py-3 bg-transparent border border-white  text-white rounded-lg font-semibold"
+						>
+							Kenali Sekolah <HiOutlineArrowSmallRight />
 						</button>
 					</div>
 				</div>
