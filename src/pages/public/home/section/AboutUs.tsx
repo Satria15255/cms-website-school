@@ -15,8 +15,8 @@ const AboutUs = () => {
 						className="rounded-t-xl w-full"
 					/>
 					<div className="flex justify-between p-5 text-sm font rounded-b-lg shadow-xl">
-						<p className="font-semibold">SMPN 2 Tambakrejo</p>
-						<p className="text-gray-600">Tambakrejo</p>
+						<p className="font-semibold">SMPN Nusantara </p>
+						<p className="text-gray-600">Jakarta</p>
 					</div>
 				</section>
 				<section className="space-y-3 p-5 xl:pl-5">

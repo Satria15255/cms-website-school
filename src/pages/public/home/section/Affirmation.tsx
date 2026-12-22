@@ -17,9 +17,7 @@ const Affirmation = () => {
 						<p className="text-xl text-[#021B3E] font-semibold">
 							Dra. Hj. Sri Rahayu, M.Pd.
 						</p>
-						<p className="text-xs">
-							Kepala Sekolah SMPN 2 Tambakrejo
-						</p>
+						<p className="text-xs">Kepala Sekolah SMPN Nusantara</p>
 					</div>
 				</div>
 				<div className="lg:w-4/5 h-full flex flex-col justify-around pt-2 gap-2 md:gap-4 lg:py-8">
@@ -36,7 +34,7 @@ const Affirmation = () => {
 						<p className="text-xl text-[#021B3E] font-semibold">
 							Dra. Hj. Sri Rahayu, M.Pd.
 						</p>
-						<p>Kepala Sekolah SMPN 2 x</p>
+						<p>Kepala Sekolah SMPN Nusantara</p>
 					</div>
 					<div>
 						<button

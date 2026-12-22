@@ -60,7 +60,7 @@ const Navbar = () => {
 						onClick={() => navigate("/")}
 						className="text-[#021B3E] text-xs lg:text-2xl font-bold"
 					>
-						SMPN 2 Tambakrejo
+						SMPN Nusantara
 					</h1>
 				</div>
 				<nav className="hidden md:block">

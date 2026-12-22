@@ -13,7 +13,7 @@ const Affirmation = () => {
 							Dra. Hj. Sri Rahayu, M.Pd.
 						</p>
 						<p className="text-sm lg:text-lg text-[#B8890B]">
-							Kepala Sekolah SMPN 2 Tambakrejo
+							Kepala Sekolah SMPN Nusantara
 						</p>
 						<span className="text-sm lg:text-lg bg-[#EBF1FF] px-5 rounded-full">
 							Magister Manajemen Pendidikan

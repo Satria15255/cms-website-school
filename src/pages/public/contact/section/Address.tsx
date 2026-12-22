@@ -119,7 +119,7 @@ const Address = () => {
 									Wahyuni, A.Md
 								</p>
 							</div>
-							<p className="text-lg 2xl:w-1/4">Ext.101</p>
+							<p className="text-lg  ">Ext.101</p>
 						</div>
 						<div className="flex items-center justify-between gap-2 bg-gray-100 rounded-xl p-4">
 							<div className="flex flex-col gap-1">
@@ -131,7 +131,7 @@ const Address = () => {
 									Maya Indah, S.Sos
 								</p>
 							</div>
-							<p className="text-lg 2xl:w-1/4">Ext.101</p>
+							<p className="text-lg  ">Ext.101</p>
 						</div>
 						<div className="flex items-center justify-between gap-2 bg-gray-100 rounded-xl p-4">
 							<div className="flex flex-col gap-1">
@@ -143,7 +143,7 @@ const Address = () => {
 									(Humas)
 								</p>
 							</div>
-							<p className="text-lg 2xl:w-1/4">Ext.108</p>
+							<p className="text-lg ">Ext.108</p>
 						</div>
 					</div>
 				</div>
